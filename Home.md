@@ -1,6 +1,6 @@
 # Magrathean Universe
 
-Generate your own universes!
+Generate your own 3D universes!
 
 Universes are consisted of spheres and subspaces.
 Spheres are physical spheres that can be thought as planets, stars, and moons.
@@ -58,7 +58,7 @@ Drop the empty subspaces and non-terminals
 _Dotted spheres are subspaces. 
 Filled lines are orbits. 
 Yellow colored spheres are illuminated stars. 
-Grey colored spheres are non-illuminated stars_
+Grey colored spheres are non-illuminated stars (Will be in 3D, not 2D)_
 
 You are left with an illuminated sphere at the center of the universe and a system orbiting that illuminated sphere consisting of an illuminated sphere at the center and a non-illuminated sphere orbiting it.
 A planet orbiting a star, with that system orbiting another star.
