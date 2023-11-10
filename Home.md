@@ -5,7 +5,10 @@ Generate your own universes!
 Universes are consisted of spheres and subspaces.
 Spheres are physical spheres that can be thought as planets, stars, and moons.
 Subspaces are spherical areas that spheres and subspaces can be allocated in.
-In a given subspace, spheres/subspaces are allocated in orbits center out.
+In a given space, spheres/subspaces are allocated in orbits center out.
+The first sphere/subspace is in the center of the space.
+Subsequent spheres/subspaces iterate out in larger and larger orbits out from the center.
+The size of these orbits are to where there are no collisions between spheres.
 
 ## Terminals
 
@@ -53,7 +56,27 @@ Drop the empty subspaces and non-terminals
 You are left with an illuminated sphere at the center of the universe and a system orbiting that illuminated sphere consisting of an illuminated sphere at the center and a non-illuminated sphere orbiting it.
 A planet orbiting a star, with that system orbiting another star.
 
-## Questions?
+## Spheres
+
+### Non-illuminated
+
+Non-illuminated spheres are what can be thought of as planets and moons.
+
+For a given non-illuminated sphere, it will be randomly assigned as a gassy, rocky, or forest sphere.
+For each type, a random texture and color will be created mimicking what that sort of planet/moon would look like.
+Normal mapping will also be used to create depth. 
+
+Non-illuminated spheres will be lit by the closest illuminated sphere.
+
+### Illuminated
+
+Illuminated spheres will provide light in the universe. 
+Their color will be determined based on their size.
+
+## User Interaction
+
+Users will setup of the configuration file and run the program. 
+Once inside the program, they will be able to freely fly around their generated universe.
 
 
 
