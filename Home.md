@@ -58,7 +58,7 @@ Drop the empty subspaces and non-terminals
 _Dotted spheres are subspaces. 
 Filled lines are orbits. 
 Yellow colored spheres are illuminated stars. 
-Grey colored spheres are non-illuminated stars (Will be in 3D, not 2D)_
+Grey colored spheres are non-illuminated stars (will be in 3D, not 2D)_
 
 You are left with an illuminated sphere at the center of the universe and a system orbiting that illuminated sphere consisting of an illuminated sphere at the center and a non-illuminated sphere orbiting it.
 A planet orbiting a star, with that system orbiting another star.
