@@ -53,6 +53,13 @@ Drop the empty subspaces and non-terminals
 (+[S])(+[S]S)
 ```
 
+![image](https://github.com/claytondunavant/magrathean-universe/assets/34897527/c492847a-6f32-42bb-ad07-35855ce71392)
+
+_Dotted spheres are subspaces. 
+Filled lines are orbits. 
+Yellow colored spheres are illuminated stars. 
+Grey colored spheres are non-illuminated stars_
+
 You are left with an illuminated sphere at the center of the universe and a system orbiting that illuminated sphere consisting of an illuminated sphere at the center and a non-illuminated sphere orbiting it.
 A planet orbiting a star, with that system orbiting another star.
 
