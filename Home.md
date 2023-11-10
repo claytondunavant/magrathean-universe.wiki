@@ -28,19 +28,30 @@ Specify further rules in the rest of the lines.
 ```
 3
 U
-U  : U(G) | (G)
+U  : U(G)
 G  : +[S]G'
-G' : G'(S')
-S  : S(S')
+G' : G'S
 ```
 
 ## Example
 
 Given the above grammar:
 
-### Iteration 1 : U
+```
+Iteration 1 : U
+Iteration 2 : U(G)
+Iteration 3 : U(G)(+[S]G')
+Iteration 4 : U(G)(+[S]G')(+[S]G'S)
+```
 
-### Iteration 2 : U(G)
+Drop the empty subspaces and non-terminals
+
+```
+(+[S])(+[S]S)
+```
+
+You are left with an illuminated sphere at the center of the universe and a system orbiting that illuminated sphere consisting of an illuminated sphere at the center and a non-illuminated sphere orbiting it.
+A planet orbiting a star, with that system orbiting another star.
 
 ## Questions?
 
